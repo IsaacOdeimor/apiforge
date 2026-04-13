@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Monaco editor fix */
+.monaco-editor {
+  border-radius: 8px;
+  overflow: hidden;
+}
